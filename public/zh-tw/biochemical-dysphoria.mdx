@@ -1,11 +1,11 @@
-import { InstagramEmbed, TwitterEmbed, Tweet, Gutter, Card } from '#src/common';
+import { InstagramEmbed, TwitterEmbed, Tweet, Gutter, Card, Image, Stack } from '#src/common';
 import Disclaimer from './_disclaimer.mdx';
 
 export const meta = {
   key: 'biochem',
   title: "性別不安的體現：生化不安",
   linkTitle: "生化不安",
-  description: "造成心理困擾的性別不安的真實生物因素。",
+  description: "失自我感與失現實感",
   aliases: ['/tw/biochemical-dysphoria']
 };
 
@@ -14,25 +14,23 @@ export const meta = {
 {/*# Biochemical Dysphoria */}
 # 生化不安
 
-{/*The primary sexual features of the body begin development during the eighth week of human gestation. Typically, by week 11, it is possible to determine the genitals of a fetus via ultrasound. The brain, however, forms [between weeks 14 and 24](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989000/#Sec5title). Current prevailing understanding of neurological development suggests that it is during these 10 weeks when the brain will either masculinize or feminize based upon the presence of testosterone in the fetus bloodstream (initiated by the SRY gene on the Y chromosome, or introduced from other sources). This process locks the brain into a pattern of either desiring estrogens or androgens. */}
-人體的第一性徵始於妊娠第八週。通常情況下，到第 11 週，就可以通過超音波檢查確定胎兒的生殖器官。然而，大腦的形成則是在[第 14 週到第 24 週之間](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989000/#Sec5title)。目前主流的神經發育學觀點認為，在這 10 週內，大腦會根據胎兒血液中睪固酮的存在與否（由 Y 染色體上的 SRY 基因啟動，或從其他來源引入）而男性化或女性化。這個過程會將大腦鎖定成渴望雌激素或雄激素的模式。
 
-{/*If your brain is wired for one kind of gonadal hormones (such as testosterone) and your body produces the other hormone (such as estradiol), this can result in a biochemical malfunction within your brain chemistry. This produces a sort of brain fog: a reduction in mental capacity and a general state of anxiety and unease. This is the source of the first two symptoms that often alleviate with medical hormonal therapy: **depersonalization and derealization (DPDR)**. */}
-如果你的大腦天生需要某一種性腺激素（例如睪固酮），而你的身體卻產生另一種激素（例如雌二醇），這可能會導致大腦化學的生化功能失常。這會產生一種腦霧：心智能力下降，並伴隨著普遍的焦慮和不安感。這就是通常透過荷爾蒙治療可以緩解的前兩種症狀的根源：**失自我感(depersonalization)和	失現實感(derealization)（DPDR）**。
+> 讓我告訴你為什麼你會在這裡。你在這裡，是因為你知道某件事。你無法解釋自己知道的是什麼，但你感覺得到。你一生都感覺得到：這個世界有什麼地方不對勁。你不知道是什麼，但它就在那裡，像插在腦中的一根刺，逼得你發狂。
 
-<Gutter>
-  <InstagramEmbed
-    href="https://www.instagram.com/p/B4fwhWAH2F-/"
-    avatar="/en/images/theredgrrl.jpg"
-    username="theredgrrl"
-    displayName="Brea"
-    src="/en/images/brea_eyes.jpg"
-    date="2019-11-05T19:54:45+00:00"
-  >
-    {/*#TransformationTuesday - As I’ve often said on posts like this, our eyes reflect our lives. The biggest difference I see in how trans people look after transition is always the eyes; often looking sad or distant in the past, and being bright and full of life in the present */}
-    #TransformationTuesday - 我在這樣的貼文中經常提到，我們的眼睛反映了我們的人生。我看到的跨性別者在轉變後外貌最大的不同，永遠都在眼神；過去的眼神通常看起來悲傷或疏離，而現在則明亮且充滿活力。
-  </InstagramEmbed>
-</Gutter>
+<Card>
+  <Stack>
+    <Card.Media>
+      <Image src="/en/images/matrix-morpheus.jpg" alt="莫菲斯坐在皮椅上，戴著深色反光眼鏡。" />
+    </Card.Media>
+    <Card.Media>
+      <Image src="/en/images/matrix-neo.jpg" alt="尼歐坐在皮椅上，帶著困惑的表情望向一旁。" />
+    </Card.Media>
+  </Stack>
+</Card>
+
+1999 年《駭客任務》上映後，圍繞現實與人類經驗的概念催生了[一整套哲學討論](https://archive.org/details/matrixphilosophy00irwi)。許多人對這部電影產生深刻共鳴，因為它描繪了兩種他們非常熟悉的憂鬱表現……
+
+## 失自我感與失現實感
 
 {/***Depersonalization** is a disconnect from your own body: an inability to believe that the person you see in the mirror is actually yourself. You feel like you are watching someone else in your body. You may find yourself not caring about what happens to your body, feeling a lack of concern with weight changes or improving your fitness because you have no ownership of this fleshy vehicle that transports you around your life. */}
 **失自我感(depersonalization)** 是指與自身身體的脫節：無法相信你在鏡子中看到的人實際上就是你自己。你感覺像是正在觀看別人操控著你的身體。你可能會發現自己不在乎身體發生了什麼事，對體重變化或增進體能缺乏關心，因為你對這個載著你生活的肉體容器沒有所有權感。
@@ -120,17 +118,36 @@ Zinnia Jones [對失自我感的描述如下](https://web.archive.org/web/201904
 - 距離以及物體大小和形狀的扭曲
 - 感覺像是你生活中事件的被動觀察者
 
-{/*If you found yourself strongly relating to *The Matrix* or *The Truman Show*, you might be experiencing derealization. This can also manifest as a feeling of otherworldliness, like you don't belong in this society. You're just walking around waiting for your super powers to appear, or for an owl to fly up with your letter to Hogwarts. As a teen I was obsessed with an episode of *The Outer Limits* where a boy discovers a spaceship under his house and learns that he and his parents aren't actually human. */}
+{/*If you found yourself strongly relating to *The Matrix* or *The Truman Show*, you might be experiencing derealization. This can also manifest as a feeling of otherworldliness, like you don't belong in this society. You're just walking around waiting for your super powers to appear, or to find out that everyone you know is just a performer in an elaborate ruse centered around you. As a teen I was obsessed with an episode of *The Outer Limits* where a boy discovers a spaceship under his house and learns that he and his parents aren't actually human. */}
 
-如果你對《駭客任務》或《楚門的世界》強烈產生共鳴，你可能正在經歷去現實感。這種感覺也可能表現為一種異世界感，就像你不屬於這個社會。你只是四處遊走，等待你的超能力出現，或者等待一隻貓頭鷹飛來，帶著你前往霍格華茲的錄取通知。在我青少年時期，我非常著迷於《第九空間》(The Outer Limits) 的一集，內容是一個男孩在他家底下發現了一艘太空船，並得知他和他的父母其實不是人類。
+如果你對《駭客任務》或《楚門的世界》強烈產生共鳴，你可能正在經歷去現實感。這種感覺也可能表現為一種異世界感，就像你不屬於這個社會。你只是四處遊走，等待你的超能力出現，或者發現你認識的每個人其實都只是圍繞著你設計的一場精心騙局中的演員。在我青少年時期，我非常著迷於《第九空間》(The Outer Limits) 的一集，內容是一個男孩在他家底下發現了一艘太空船，並得知他和他的父母其實不是人類。
 
 {/*DPDR sometimes comes with an emotional stunting. You are able to laugh and find humor, but rarely ever genuine joy. Moments of sadness or grief cause you to just go numb, dissociated by the event that caused it. This can also go in the opposite direction, where the person is under so much anxiety that their emotional response is extremely disproportionate to the catalyst, resulting in severe crying or violent outbursts from seemingly small events. */}
 
-現實解離人格解離症 (DPDR) 有時會伴隨著情緒上的遲鈍。你能夠笑也能找到幽默感，但卻很少感受到真正的快樂。傷心或哀痛的時刻只會讓你感到麻木，與造成它的事件脫離。這也可能走向相反的方向，患者處於極度焦慮的狀態，他們的情緒反應與觸發事件的比例極度不相稱，導致看似微不足道的小事就引起劇烈哭泣或暴怒。
+失自我感與失現實感（DPDR）有時會伴隨情緒上的遲鈍。你仍然能笑、能感受到幽默，卻很少真正感到喜悅。悲傷或哀痛的時刻可能只讓你變得麻木，與造成情緒的事件解離。也可能走向另一個極端：當事人承受高度焦慮時，情緒反應會與觸發事件極不成比例，讓看似微小的事情引發劇烈哭泣或強烈爆發。
 
-{/*It's important to note that DPDR is not exclusive to gender dysphoria. This condition is comorbid with several other mental health issues, including chronic depression, obsessive compulsive disorder, and borderline personality disorder. DPDR should not be taken as a sign of gender dysphoria purely on its own; it's just a big alarm signal that something is very wrong. It's also usually pretty easy to spot externally, once you know how to watch for it. People with DPDR tend to have a mile long stare as they move about in the world; eyes so gloomy and dead that they look like a shell. One of the most common comments on transition timelines is how the eyes gain so much spark. */}
 
-重要的是，現實解離人格解離症(DPDR)並非性別不安所獨有。這種病症與其他幾種心理健康問題共病，包括慢性憂鬱症、強迫症和邊緣型人格障礙。不應單純將現實解離人格解離症視為性別焦慮的徵兆；它只是一個很大的警訊，表明情況非常不對勁。一旦你知道如何觀察它，通常也很容易從外部發現。現實解離人格解離症患者在世上走動時，往往眼神茫然，目光呆滯無神，看起來像個空殼。在跨性別者轉變過程的記錄中，最常見的評論之一就是眼神如何變得更有神采。
+<Gutter>
+  <InstagramEmbed
+    href="https://www.instagram.com/p/B4fwhWAH2F-/"
+    avatar="/en/images/theredgrrl.jpg"
+    username="theredgrrl"
+    displayName="Brea"
+    src="/en/images/brea_eyes.jpg"
+    date="2019-11-05T19:54:45+00:00"
+  >
+    #TransformationTuesday - 我在這樣的貼文中經常提到，我們的眼睛反映了我們的人生。我看到跨性別者在轉變後外貌最大的不同，永遠都在眼神；過去的眼神通常看起來悲傷或疏離，而現在則明亮且充滿活力。
+  </InstagramEmbed>
+</Gutter>
+
+{/*It's important to note that DPDR is not exclusive to gender dysphoria. This condition is co-morbid with several other mental health issues, including chronic depression, obsessive compulsive disorder, and borderline personality disorder. DPDR should not be taken as a sign of gender dysphoria purely on its own; it's just a big alarm signal that something is very wrong. It's also usually pretty easy to spot externally, once you know how to watch for it. People with DPDR tend to have a mile long stare as they move about in the world; eyes so gloomy and dead that they look like a shell. One of the most common comments on transition timelines is how the eyes gain so much spark. */}
+
+重要的是，失自我感與失現實感（DPDR）並非性別不安所獨有。它也會與其他多種心理健康狀況共存，包括慢性憂鬱症、強迫症與邊緣型人格障礙。不能只因為出現 DPDR 就把它視為性別不安的證據；它更像是一個強烈警訊，表示某些事情出了嚴重問題。一旦知道要觀察什麼，DPDR 通常也不難從外在看出來：當事人在日常生活中可能長時間眼神放空，目光黯淡而缺乏神采。跨性別者的轉變歷程中，最常見的評論之一，就是眼神變得明亮、有生命力。
+
+
+
+{/*The exact chemical cause of DPDR has not yet been fully explained. It appears to be connected to dopamine and serotonin processing, but how this plays out with gender dysphoria is still unclear. Attempts to come up with explanations have crumbled when faced with the reality that DPDR is alleviated for both transfeminine and transmasculine individuals. But the evidence is pretty large that when it is caused by gender dysphoria, hormonal transition [alleviates it very quickly](https://genderanalysis.net/2017/09/in-our-own-words-transgender-experiences-of-depersonalization/), often within weeks of initiation */}
+DPDR 的確切化學機制目前仍未完全釐清。它似乎與多巴胺和血清素的處理有關，但這與性別不安之間如何互動仍不清楚。過去試圖提出的解釋，在面對跨女性與跨男性的 DPDR 都可能隨性別轉變而改善這項事實時，很難站得住腳。不過，已有相當多證據顯示，當 DPDR 是由性別不安引起時，荷爾蒙轉變往往能[很快緩解](https://genderanalysis.net/2017/09/in-our-own-words-transgender-experiences-of-depersonalization/)（英文），常在開始治療後數週內出現改善。
 
 <TwitterEmbed >
   <Tweet
@@ -230,9 +247,9 @@ Zinnia Jones [對失自我感的描述如下](https://web.archive.org/web/201904
 </Gutter>
 
 
-{/*Sometimes you will hear naysayers suggesting that taking hormone therapy always improves mental health. I heard this myself when I came out to my mother. "Estrogen makes everyone happier." This is flat out false. When cis people are put on cross-hormone therapy it always results in dysphoria. This is one reason why Spironolactone is rarely ever prescribed to men, because the anti-androgen factor causes mental instability. Five to ten percent of cis women suffer from [polycystic ovary syndrome (PCOS)](https://en.wikipedia.org/wiki/Polycystic_ovary_syndrome), a condition which causes the ovaries to produce testosterone instead of estrogen. Ask any one of them how their mental health has been, and they will give you an earful. */}
+{/*Sometimes you will hear naysayers suggesting that taking hormone therapy always improves mental health. I heard this myself when I came out to my mother. "Estrogen makes everyone happier." This is flat out false. When cis people are put on cross-hormone therapy it always results in dysphoria. This is one reason why Spironolactone is rarely ever prescribed to men, because the anti-androgen factor causes mental instability. Five to ten percent of cis women suffer from [Polyendocrine Metabolic Ovarian Syndrome (PCOS)](https://en.wikipedia.org/wiki/Polyendocrine_metabolic_ovarian_syndrome), a condition which interferes with the metabolic pathways in the ovaries that convert androgens into estrogens, causing elevated testosterone levels. Ask any one of them how their mental health has been, and I'm sure they will much to tell you. */}
 
-有時你會聽到反對者聲稱，接受激素治療總是能改善心理健康。當我向我母親出櫃時，我自己也聽到了這種說法。「雌激素讓每個人都更快樂。」這完全是錯誤的。當順性別者接受跨性別激素治療時，總是會導致不安感。這就是螺環固醇內酮(Spironolactone)很少開給男性的原因之一，因為它的抗雄激素作用會導致心理不穩定。百分之五到十的順性別女性患有多囊性卵巢症候群 (PCOS)，這種疾病會導致卵巢產生睪固酮而不是雌激素。問她們任何一個人的心理健康狀況如何，她們都會滔滔不絕地向你傾訴。
+有時你會聽到反對者聲稱，接受荷爾蒙治療總是會改善心理健康。我向母親出櫃時也聽過這種說法：「雌激素會讓每個人更快樂。」這完全是錯的。當順性別者接受與其性別不相符的荷爾蒙治療時，會造成性別不安。這也是螺內酯（Spironolactone）很少開給男性的原因之一，因為其抗雄激素作用可能造成心理不穩定。約 5% 至 10% 的順性別女性有[多內分泌代謝性卵巢症候群（Polyendocrine Metabolic Ovarian Syndrome，PMOS；原稱 PCOS）](https://en.wikipedia.org/wiki/Polyendocrine_metabolic_ovarian_syndrome)（英文），這種狀況會干擾卵巢中將雄激素轉換為雌激素的代謝路徑，造成睪固酮濃度升高。問任何一位當事人她們的心理健康如何，我相信她們會有很多話可說。
 
 {/*One very potent demonstration of this is the tragic case of [David Reimer](https://en.wikipedia.org/wiki/David_Reimer). At seven months of age David and his twin brother were given circumcisions to treat a bad case of phimosis (a skin condition on the foreskin). David's went horribly wrong, and the penis was destroyed. The decision was made to perform vaginoplasty and raise him as a girl, including estrogen therapy at pubescence. By the age of 13, he was deep into suicidal depression and suffering greatly, as no amount of coaching and encouraging can make a boy enjoy being a girl. When his parents informed him of what had happened, he returned to a male presentation, switched to testosterone therapy, and over the course of his teen years had multiple operations in order to transition back to male. */}
 

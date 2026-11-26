@@ -1,4 +1,4 @@
-import { Note, Gutter, Card, TwitterEmbed, Tweet } from '#src/common';
+import { Note, Gutter, Card, TwitterEmbed, Tweet, Embed } from '#src/common';
 import Disclaimer from './_disclaimer.mdx';
 
 export const meta = {
@@ -26,7 +26,7 @@ export const meta = {
       date="2020-01-22T12:42:38.000Z"
     >
       <Tweet.Body>
-        <a href="https://twitter.com/precociouspants" class="mention">@precociouspants</a> <a href="https://twitter.com/TorgHacker" class="mention">@TorgHacker</a> You don't need dysphoria to be trans!
+        You don't need dysphoria to be trans!
 
         But also, I've seen "angst over not being dysphoric enough" described as a sort of meta-dysphoria? Because it's distress you experience when you're worried you aren't \_\_\_\_\_ enough to be your gender.
       </Tweet.Body>
@@ -116,6 +116,21 @@ export const meta = {
       </Tweet.Body>
     </Tweet>
   </TwitterEmbed>
+
+  <Card>
+    <Card.Header>延伸閱讀……</Card.Header>
+    <Card.Content>
+      <Embed
+        origin="Stainedglasswoman"
+        title="Awkward Feelings"
+        description="「性別欣快勃起」、混亂的大腦，以及跨性別政治"
+        href="https://stainedglasswoman.substack.com/p/awkward-feelings"
+        thumbnail="/embeds/awkward-feelings/thumbnail.jpg"
+        target="_blank"
+        rel="noreferrer"
+      />
+    </Card.Content>
+  </Card>
 </Gutter>
 
 {/*This pattern was strongly reinforced during the late 1980s when the autogynephelia (AGP) theory of Ray Blanchard gained a lot of traction as trans awareness was just starting to escalate. AGP is a pseudo-scientific explanation intended to "explain" the source of trans women's identities using [paraphilias](https://en.wikipedia.org/wiki/Paraphilia). Blanchard separated trans women according to if they were attracted to men or to women, while simultaneously invalidating their womanhood. His work completely ignored transgender men, and he dismisses non-binary identities outright. */}
